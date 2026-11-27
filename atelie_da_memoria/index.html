@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jogo da memória com uma pegada bem Fashion.">
+  <title>Lurockmax</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <p class="eyebrow">UM JOGO DE MEMÓRIA FASHION</p>
+      <h1>Lurockmax <span>Fashion</span></h1>
+      <p class="intro">Encontre os pares e descubra alguns ícones do universo da moda.</p>
+    </header>
+
+    <section class="game-panel" aria-label="Painel do jogo">
+      <div class="toolbar">
+        <div class="stat"><span class="stat-label">MOVIMENTOS</span><strong id="moves">0</strong></div>
+        <div class="stat"><span class="stat-label">TEMPO</span><strong id="timer">00:00</strong></div>
+        <div class="stat"><span class="stat-label">PARES</span><strong id="pairs">0/6</strong></div>
+        <button id="restart" class="restart" type="button">Recomeçar ↻</button>
+      </div>
+
+      <div id="game-board" class="game-board" aria-label="Cartas do jogo"></div>
+
+      <p id="message" class="message" role="status" aria-live="polite">
+        Escolha duas cartas e encontre os pares correspondentes.
+      </p>
+    </section>
+
+    <footer>
+      <span>✦</span> Feito com estilo pela Lurockmax. Games e Moda são as minhas paixões. <span>✦</span>
+    </footer>
+  </main>
+
+  <div id="win-modal" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="win-title">
+      <div class="sparkle">✦</div>
+      <p class="eyebrow">COLEÇÃO COMPLETA</p>
+      <h2 id="win-title">Você arrasou!</h2>
+      <p id="win-details">Todos os pares foram encontrados.</p>
+      <button id="play-again" class="primary-button" type="button">Bora mais uma vez?</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
